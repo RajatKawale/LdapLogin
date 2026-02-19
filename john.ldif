@@ -1,0 +1,8 @@
+dn: uid=john,dc=example,dc=com
+objectClass: inetOrgPerson
+uid: john
+sn: Doe
+cn: John Doe
+mail: john@example.com
+userPassword: secret
+

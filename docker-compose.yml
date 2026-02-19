@@ -1,0 +1,26 @@
+version: '3'
+
+services:
+  ldap:
+    image: osixia/openldap:1.5.0
+    container_name: ldap
+
+    environment:
+      LDAP_ORGANISATION: "My Org"
+      LDAP_DOMAIN: "example.com"
+      LDAP_ADMIN_PASSWORD: "admin"
+
+      LDAP_TLS: "true"
+      LDAP_TLS_VERIFY_CLIENT: "never"
+
+      LDAP_TLS_CRT_FILENAME: "ldap.crt"
+      LDAP_TLS_KEY_FILENAME: "ldap.key"
+      LDAP_TLS_CA_CRT_FILENAME: "ldap.crt"
+
+    ports:
+      - "389:389"
+      - "636:636"
+
+    volumes:
+      - ./ldap-certs:/container/service/slapd/assets/certs
+

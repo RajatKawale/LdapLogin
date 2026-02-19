@@ -1,0 +1,6 @@
+dn: cn=admins,dc=example,dc=com
+objectClass: top
+objectClass: groupOfNames
+cn: admins
+member: uid=john,dc=example,dc=com
+
